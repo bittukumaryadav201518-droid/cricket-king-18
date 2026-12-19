@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cricket King 18 Live</title>
+<style>
+body {
+  background: #101827;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+.card {
+  background: #203047;
+  padding: 25px;
+  border-radius: 20px;
+}
+h1 { color: gold; }
+h2 { font-size: 36px; }
+button {
+  background: green;
+  color: white;
+  padding: 15px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 18px;
+}
+</style>
+</head>
+<body>
+
+<h1>🏏 Cricket King 18</h1>
+<div class="card">
+<p>🔴 TEST SCORE</p>
+<h2>IND vs AUS</h2>
+<h2>156/3</h2>
+<p>Overs: 15.2</p>
+<p>India Batting</p>
+
+<button onclick="commentary()">
+🔊 Hindi Commentary
+</button>
+</div>
+
+<script>
+function commentary() {
+  const msg = new SpeechSynthesisUtterance(
+    "भारत का स्कोर तीन विकेट पर एक सौ छप्पन रन है।"
+  );
+  msg.lang = "hi-IN";
+  msg.rate = 0.9;
+  speechSynthesis.speak(msg);
+}
+</script>
+
+</body>
+</html>
