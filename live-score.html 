@@ -53,6 +53,21 @@ function commentary() {
   speechSynthesis.speak(msg);
 }
 </script>
+<div style="text-align:center; padding:20px;">
+  <button onclick="hindiVoice()">
+    🔊 हिंदी कमेंट्री सुनें
+  </button>
+</div>
 
+<script>
+function hindiVoice() {
+  const voice = new SpeechSynthesisUtterance(
+    "नमस्कार दोस्तों! क्रिकेट किंग 18 में आपका स्वागत है।"
+  );
+  voice.lang = "hi-IN";
+  voice.rate = 0.9;
+  speechSynthesis.speak(voice);
+}
+</script>
 </body>
 </html>
